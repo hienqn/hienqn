@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Hien Nguyen — Software Engineer at Zillow, systems builder, writer">
+  <rect width="880" height="236" rx="12" fill="#FAF7F2"/>
+  <rect x="0.75" y="0.75" width="878.5" height="234.5" rx="11.25" fill="none" stroke="#E3DBCE" stroke-width="1.5"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M18 26 V18 H26 M862 26 V18 H854 M18 210 V218 H26 M862 210 V218 H854" fill="none" stroke="#C9BFAF" stroke-width="1"/>
+
+  <!-- Left editorial column -->
+  <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#B4532A">IRVINE, CA  ·  SOFTWARE ENGINEER AT ZILLOW</text>
+
+  <text x="44" y="108" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="400" letter-spacing="-0.8" fill="#1C1917">Hien Nguyen</text>
+
+  <text x="44" y="144" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="18.5" fill="#575049">Building software with care, and taking systems</text>
+  <text x="44" y="169" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="18.5" fill="#575049">apart to see how they tick.</text>
+
+  <!-- Quiet bottom metadata -->
+  <line x1="44" y1="194" x2="520" y2="194" stroke="#E3DBCE" stroke-width="1"/>
+  <text x="44" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#7D7469">FULL-STACK &amp; INFRA   ·   MAVERICK-OS   ·   CS 162 / CS 168   ·   @HIENQN</text>
+
+  <!-- Right architectural bookplate -->
+  <rect x="572" y="32" width="268" height="172" rx="8" fill="#F2ECE2" stroke="#E3DBCE" stroke-width="1"/>
+  <text x="590" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#B4532A">FIG. 01</text>
+  <text x="646" y="54" font-family="Georgia, 'Times New Roman', Times, serif" font-size="12" fill="#575049">Kernel Stack</text>
+  <line x1="590" y1="63" x2="822" y2="63" stroke="#E3DBCE" stroke-width="1"/>
+
+  <!-- Stack layers -->
+  <rect x="590" y="73" width="232" height="22" rx="4" fill="#FAF7F2" stroke="#D9CFC0" stroke-width="1"/>
+  <circle cx="603" cy="84" r="2.8" fill="#B4532A"/>
+  <text x="614" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#1C1917">User Programs &amp; Syscalls</text>
+  <text x="812" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8C8277">R3</text>
+
+  <rect x="590" y="101" width="232" height="22" rx="4" fill="#FAF7F2" stroke="#E3DBCE" stroke-width="1"/>
+  <circle cx="603" cy="112" r="2.5" fill="#A69B8D"/>
+  <text x="614" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#3D3833">Virtual Memory · CoW Fork</text>
+  <text x="812" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8C8277">R0</text>
+
+  <rect x="590" y="129" width="232" height="22" rx="4" fill="#FAF7F2" stroke="#E3DBCE" stroke-width="1"/>
+  <circle cx="603" cy="140" r="2.5" fill="#A69B8D"/>
+  <text x="614" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#3D3833">Journaling FS &amp; Scheduler</text>
+  <text x="812" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8C8277">R0</text>
+
+  <rect x="590" y="157" width="232" height="22" rx="4" fill="#EAE2D5" stroke="#D9CFC0" stroke-width="1"/>
+  <circle cx="603" cy="168" r="2.5" fill="#7D7469"/>
+  <text x="614" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#575049">x86 / RISC-V · QEMU</text>
+  <text x="812" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8C8277">HW</text>
+
+  <text x="590" y="195" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8C8277">hienqn/maverick-os · C &amp; TypeScript</text>
+</svg>
